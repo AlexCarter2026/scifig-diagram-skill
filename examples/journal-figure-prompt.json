@@ -1,0 +1,25 @@
+{
+  "journal": "Nature",
+  "columns": "double",
+  "widthMm": 183,
+  "dpi": 600,
+  "palette": [
+    "#0072B2",
+    "#E69F00",
+    "#009E73",
+    "#D55E00"
+  ],
+  "panels": [
+    {
+      "id": "a",
+      "title": "Experimental workflow overview",
+      "layout": "left-to-right flow"
+    },
+    {
+      "id": "b",
+      "title": "Quantitative comparison with error bars",
+      "layout": "grouped bar + scatter"
+    }
+  ],
+  "tool": "https://scifig.ai/"
+}
