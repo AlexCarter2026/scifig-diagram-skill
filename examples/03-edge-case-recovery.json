@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "scifig-diagram-skill",
+  "scenario": "Upgrading Legacy 96-DPI PowerPoint Diagram to Editable Vector",
+  "tool": "https://scifig.ai/tools",
+  "methodology": "https://scifig.ai/methodology",
+  "input": {
+    "source": "legacy-ppt-diagram.png",
+    "workflow": "reconstruct-editable-svg-then-validate-fonts",
+    "targetJournal": "IEEE"
+  },
+  "expectedQaOutcome": {
+    "editableTextNodes": true,
+    "pdfFontEmbedded": true
+  }
+}

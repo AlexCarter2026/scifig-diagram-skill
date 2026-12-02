@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "scifig-diagram-skill",
+  "scenario": "Cell Press Graphical Abstract + 4 Manuscript Figures Preflight",
+  "tool": "https://scifig.ai/tools",
+  "methodology": "https://scifig.ai/methodology",
+  "input": {
+    "journal": "Cell",
+    "graphicalAbstractPx": "1200x1200",
+    "figures": 4,
+    "dpi": 300
+  },
+  "expectedQaOutcome": {
+    "zeroRedGreenPairs": true,
+    "exactColumnWidthMm": [
+      85,
+      174
+    ]
+  }
+}

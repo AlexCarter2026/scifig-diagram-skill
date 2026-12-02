@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "scifig-diagram-skill",
+  "scenario": "Nature Double-Column Multi-Panel Mechanism & Quantitative Figure",
+  "tool": "https://scifig.ai/tools",
+  "methodology": "https://scifig.ai/methodology",
+  "input": {
+    "journal": "Nature",
+    "columns": "double",
+    "widthMm": 183,
+    "dpi": 600,
+    "palette": "okabe-ito",
+    "panels": [
+      "a-pathway",
+      "b-quantification",
+      "c-model"
+    ]
+  },
+  "expectedQaOutcome": {
+    "minFontPt": 6,
+    "minStrokePt": 0.5,
+    "formats": [
+      "svg",
+      "pdf",
+      "tiff-lzw"
+    ]
+  }
+}
